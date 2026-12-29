@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="The Knowledge Corner — supportive tuition and coaching for Classes 5 to 10.">
+  <title>The Knowledge Corner | Learn with Confidence</title>
+  <style>
+    :root{--navy:#142b4a;--blue:#2563eb;--sky:#eaf2ff;--gold:#f5b942;--ink:#182536;--muted:#64748b;--white:#fff;--line:#e5eaf1}
+    *{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;font-family:Inter,Arial,sans-serif;color:var(--ink);line-height:1.6;background:#fff}
+    a{color:inherit;text-decoration:none}.wrap{width:min(1120px,92%);margin:auto}
+    header{position:sticky;top:0;background:#ffffffed;backdrop-filter:blur(12px);z-index:10;border-bottom:1px solid var(--line)}
+    .nav{height:72px;display:flex;align-items:center;justify-content:space-between;gap:20px}
+    .brand{display:flex;align-items:center;gap:11px;font-weight:800;color:var(--navy);font-size:1.05rem}
+    .logo{height:42px;width:42px;border-radius:13px;background:var(--blue);color:white;display:grid;place-items:center;font-weight:900;font-size:1.2rem}
+    nav{display:flex;gap:25px;align-items:center;font-size:.94rem;color:#334155}nav a:hover{color:var(--blue)}
+    .btn{display:inline-block;background:var(--blue);color:white;padding:12px 19px;border-radius:10px;font-weight:700;border:0;cursor:pointer}
+    .btn:hover{background:#174fc5}.btn.light{background:white;color:var(--navy);border:1px solid var(--line)}
+    .hero{background:linear-gradient(120deg,#eef5ff 0%,#f8fbff 55%,#fff7e8 100%);padding:78px 0 72px;overflow:hidden}
+    .hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:55px;align-items:center}
+    .eyebrow{color:var(--blue);font-weight:800;text-transform:uppercase;letter-spacing:1.6px;font-size:.78rem}
+    h1{font-size:clamp(2.5rem,5vw,4.4rem);line-height:1.08;letter-spacing:-2px;color:var(--navy);margin:14px 0 18px}
+    .hero p{font-size:1.1rem;color:#52647a;max-width:590px;margin-bottom:27px}
+    .hero-actions{display:flex;gap:12px;flex-wrap:wrap}.visual{background:var(--navy);border-radius:28px;padding:25px;color:white;min-height:340px;position:relative;box-shadow:0 25px 60px #142b4a22}
+    .visual-top{display:flex;justify-content:space-between;align-items:center;color:#c8d8f0;font-size:.85rem}
+    .book{background:#fff;color:var(--navy);border-radius:16px;padding:22px;margin-top:25px;transform:rotate(-2deg);box-shadow:0 15px 35px #0002}
+    .book small{color:var(--blue);font-weight:800;letter-spacing:1px}.book h2{font-size:1.8rem;line-height:1.2;margin:8px 0}.book p{font-size:.9rem;margin:0;color:var(--muted)}
+    .floating{position:absolute;right:12px;bottom:15px;background:var(--gold);color:#35270c;padding:12px 16px;border-radius:12px;font-weight:800;transform:rotate(3deg)}
+    section{padding:76px 0}.section-head{text-align:center;max-width:650px;margin:0 auto 38px}.section-head h2{font-size:2.1rem;color:var(--navy);margin:7px 0}.section-head p{color:var(--muted);margin:0}
+    .cards{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}.card{border:1px solid var(--line);border-radius:17px;padding:25px;background:white;box-shadow:0 8px 25px #152b4a08}
+    .icon{width:46px;height:46px;border-radius:13px;background:var(--sky);display:grid;place-items:center;font-size:1.35rem}
+    .card h3{color:var(--navy);margin:15px 0 6px}.card p{color:var(--muted);margin:0;font-size:.95rem}
+    .levels{background:#f7f9fc}.level-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+    .level{background:white;border:1px solid var(--line);border-radius:15px;padding:22px;text-align:center}
+    .level strong{display:block;color:var(--blue);font-size:1.45rem}.level span{color:var(--muted);font-size:.9rem}
+    .why{display:grid;grid-template-columns:1fr 1fr;gap:45px;align-items:center}.why-panel{background:var(--sky);border-radius:22px;padding:32px}
+    .why-panel h3{color:var(--navy);font-size:1.6rem;margin:0 0 12px}.check{display:flex;gap:11px;margin:13px 0;color:#334155}.check b{color:#16845b}
+    .contact{background:var(--navy);color:white}.contact .section-head h2{color:white}.contact .section-head p{color:#c4d2e4}
+    .contact-box{max-width:720px;margin:auto;background:white;color:var(--ink);border-radius:20px;padding:28px}
+    form{display:grid;grid-template-columns:1fr 1fr;gap:14px}label{font-size:.88rem;font-weight:700;color:#334155}input,select,textarea{width:100%;padding:12px;border:1px solid #d8e0ea;border-radius:9px;font:inherit;margin-top:5px;background:#fff}
+    .full{grid-column:1/-1}textarea{min-height:95px;resize:vertical}.form-note{font-size:.8rem;color:var(--muted);margin:10px 0 0}
+    footer{background:#0d2038;color:#b7c5d8;padding:25px 0;font-size:.88rem}.foot{display:flex;justify-content:space-between;gap:15px;flex-wrap:wrap}
+    @media(max-width:760px){nav{display:none}.hero{padding:55px 0}.hero-grid,.why{grid-template-columns:1fr;gap:30px}.visual{min-height:300px}.cards{grid-template-columns:1fr}.level-grid{grid-template-columns:repeat(2,1fr)}section{padding:58px 0}}
+    @media(max-width:460px){form{grid-template-columns:1fr}.full{grid-column:auto}.level-grid{grid-template-columns:1fr 1fr}.contact-box{padding:19px}h1{letter-spacing:-1px}}
+  </style>
+</head>
+<body>
+<header><div class="wrap nav">
+  <a class="brand" href="#home"><span class="logo">K</span><span>The Knowledge Corner</span></a>
+  <nav><a href="#about">About</a><a href="#classes">Classes</a><a href="#why-us">Why us</a><a href="#contact">Contact</a></nav>
+  <a class="btn" href="#contact">Enquire now</a>
+</div></header>
+<main>
+<section class="hero" id="home"><div class="wrap hero-grid">
+  <div><div class="eyebrow">Learn • Understand • Grow</div>
+    <h1>Build strong foundations. Shape a brighter future.</h1>
+    <p>Welcome to The Knowledge Corner — a learning space focused on clear concepts, consistent practice and confidence in every student.</p>
+    <div class="hero-actions"><a class="btn" href="#classes">Explore classes</a><a class="btn light" href="#contact">Get in touch</a></div>
+  </div>
+  <div class="visual"><div class="visual-top"><span>THE KNOWLEDGE CORNER</span><span>✦ LEARN</span></div>
+    <div class="book"><small>YOUR LEARNING JOURNEY</small><h2>Every question is a chance to grow.</h2><p>Curiosity today. Confidence tomorrow.</p></div>
+    <div class="floating">Keep learning! ✨</div>
+  </div>
+</div></section>
+<section id="about"><div class="wrap"><div class="section-head"><div class="eyebrow">A little about us</div><h2>Learning made clear and meaningful</h2><p>We aim to make classroom learning engaging, structured and easy to understand. Our focus is on helping students develop knowledge as well as independent study habits.</p></div>
+  <div class="cards">
+    <article class="card"><div class="icon">📘</div><h3>Concept clarity</h3><p>Understand the “why” behind each topic with simple explanations and examples.</p></article>
+    <article class="card"><div class="icon">✍️</div><h3>Regular practice</h3><p>Build confidence through revision, written work and topic-wise practice.</p></article>
+    <article class="card"><div class="icon">🎯</div><h3>Student focus</h3><p>Encourage questions, identify learning gaps and support steady progress.</p></article>
+  </div>
+</div></section>
+<section class="levels" id="classes"><div class="wrap"><div class="section-head"><div class="eyebrow">Our classes</div><h2>Support for Classes 5–10</h2><p>Academic support for school students, with teaching aligned to their school curriculum.</p></div>
+  <div class="level-grid">
+    <div class="level"><strong>Class 5–6</strong><span>Build the basics</span></div>
+    <div class="level"><strong>Class 7–8</strong><span>Strengthen concepts</span></div>
+    <div class="level"><strong>Class 9</strong><span>Prepare with purpose</span></div>
+    <div class="level"><strong>Class 10</strong><span>Board-year support</span></div>
+    <div class="level"><strong>CBSE</strong><span>Curriculum support</span></div>
+    <div class="level"><strong>BSEB / ICSE</strong><span>Curriculum support</span></div>
+  </div>
+</div></section>
+<section id="why-us"><div class="wrap why">
+  <div><div class="eyebrow">Why choose us</div><h2 style="font-size:2.2rem;line-height:1.2;color:var(--navy)">A positive place to ask, practise and improve.</h2><p style="color:var(--muted)">Good learning takes patience and consistency. We encourage students to take part actively and make progress step by step.</p></div>
+  <div class="why-panel"><h3>Our learning approach</h3>
+    <div class="check"><b>✓</b><span>Simple, structured explanations</span></div>
+    <div class="check"><b>✓</b><span>Revision and practice activities</span></div>
+    <div class="check"><b>✓</b><span>Supportive learning environment</span></div>
+    <div class="check"><b>✓</b><span>Focus on confidence and consistency</span></div>
+  </div>
+</div></section>
+<section class="contact" id="contact"><div class="wrap"><div class="section-head"><div class="eyebrow" style="color:#9fc0ff">Start a conversation</div><h2>Have a question about classes?</h2><p>Send an enquiry and the institute can get back to you.</p></div>
+  <div class="contact-box"><form id="enquiry">
+    <label>Student / Parent name<input name="name" required placeholder="Enter your name"></label>
+    <label>Contact number<input name="phone" type="tel" required placeholder="Enter phone number"></label>
+    <label>Class<select name="class" required><option value="">Choose class</option><option>Class 5</option><option>Class 6</option><option>Class 7</option><option>Class 8</option><option>Class 9</option><option>Class 10</option></select></label>
+    <label>Board<select name="board"><option>CBSE</option><option>BSEB</option><option>ICSE</option><option>Other</option></select></label>
+    <label class="full">Message<textarea name="message" placeholder="Tell us what you would like to know"></textarea></label>
+    <div class="full"><button class="btn" type="submit">Prepare enquiry</button><p class="form-note" id="form-note">This demo form opens your email app with the enquiry. Add the institute's email address in the website code before publishing.</p></div>
+  </form></div>
+</div></section>
+</main>
+<footer><div class="wrap foot"><span>© <span id="year"></span> The Knowledge Corner. All rights reserved.</span><span>Learn with confidence. Grow with knowledge.</span></div></footer>
+<script>
+document.getElementById('year').textContent = new Date().getFullYear();
+document.getElementById('enquiry').addEventListener('submit', function(e){
+  e.preventDefault();
+  const d = new FormData(this);
+  const body = `Name: ${d.get('name')}%0D%0APhone: ${d.get('phone')}%0D%0AClass: ${d.get('class')}%0D%0ABoard: ${d.get('board')}%0D%0AMessage: ${d.get('message')}`;
+  // Replace institute@example.com with the institute's real email address.
+  window.location.href = `mailto:institute@example.com?subject=Website%20class%20enquiry&body=${body}`;
+});
+</script>
+</body></html>
